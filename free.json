@@ -1,29 +1,22 @@
 {
-  "signature": "CURRENT:Bread and Fred,Firestone – Idle Clicker Online RPG|UPCOMING:Strange Antiquities",
-  "updated_at": "2026-11-26T16:21:02.255170+00:00",
+  "signature": "CURRENT:Strange Antiquities|UPCOMING:Mystery Game 1 - Holiday Sale 2026",
+  "updated_at": "2026-12-04T07:29:14.320110+00:00",
   "current_games": [
-    {
-      "title": "Bread and Fred",
-      "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "link": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362",
-      "start": "26 Nov 2026, 09:30 PM IST",
-      "end": "03 Dec 2026, 09:30 PM IST"
-    },
-    {
-      "title": "Firestone – Idle Clicker Online RPG",
-      "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
-      "link": "https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b",
-      "start": "26 Nov 2026, 09:30 PM IST",
-      "end": "03 Dec 2026, 09:30 PM IST"
-    }
-  ],
-  "upcoming_games": [
     {
       "title": "Strange Antiquities",
       "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
       "link": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
       "start": "03 Dec 2026, 09:30 PM IST",
       "end": "10 Dec 2026, 09:30 PM IST"
+    }
+  ],
+  "upcoming_games": [
+    {
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "link": "https://store.epicgames.com/en-US/p/[]",
+      "start": "10 Dec 2026, 09:30 PM IST",
+      "end": "17 Dec 2026, 09:30 PM IST"
     }
   ]
 }

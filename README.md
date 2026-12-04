@@ -35,18 +35,20 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **03 Dec 2026, 11:39 AM IST**  
+Last updated: **04 Dec 2026, 12:59 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Bread and Fred** - free until `03 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/bread-and-fred-1db362))
-- **Firestone – Idle Clicker Online RPG** - free until `03 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b))
+- **Strange Antiquities** - free until `10 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/strange-antiquities-e37660))
 
 ### Upcoming on Epic
-- **Strange Antiquities** - starts `03 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/strange-antiquities-e37660))
+- **Mystery Game 1 - Holiday Sale 2026** - starts `10 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
 
 ### Steam
-- No Steam freebies found.
+- **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2))
+- **Fallout 76** - Free Weekend ([Open](https://store.steampowered.com/app/1151340))
+- **Starship Troopers: Extermination** - Free Weekend ([Open](https://store.steampowered.com/app/1268750))
+- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1))
 <!-- README_AUTO_SECTION:END -->
 
 ---

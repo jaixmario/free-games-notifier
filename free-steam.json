@@ -1,5 +1,34 @@
 {
-  "signature": "",
-  "updated_at": "2026-11-24T03:46:10.837546+00:00",
-  "games": []
+  "signature": "Free Weekend::Fallout 76::https://store.steampowered.com/app/1151340|Free Weekend::Starship Troopers: Extermination::https://store.steampowered.com/app/1268750|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
+  "updated_at": "2026-12-04T07:29:30.452500+00:00",
+  "games": [
+    {
+      "type": "Free to Keep",
+      "title": "Edge of Memories - Legacy Costume Pack",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
+      "time": "Limited Time Offer"
+    },
+    {
+      "type": "Free Weekend",
+      "title": "Fallout 76",
+      "link": "https://store.steampowered.com/app/1151340",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/df92ec9e49b1b17fe27743fb/0ebd37013fdc3904e42d34745f24a4e72e2cbb25/vertical_capsule_english.jpg?t=1795645362",
+      "time": "Offer ends %1$s."
+    },
+    {
+      "type": "Free Weekend",
+      "title": "Starship Troopers: Extermination",
+      "link": "https://store.steampowered.com/app/1268750",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/feb611f4c1621e6b8e907511/f2a6ded7f9223b471c544c83c5e6e7dbf3b0d832/vertical_capsule_english.png?t=1794941648",
+      "time": "Offer ends %1$s."
+    },
+    {
+      "type": "Free to Keep",
+      "title": "World of Warships — Starter Pack: Ishizuchi",
+      "link": "https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
+      "time": "Limited Time Offer"
+    }
+  ]
 }
