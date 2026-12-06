@@ -49,13 +49,17 @@ function createGameCard(game, options = {}) {
   card.className = "game-card";
   card.style.animationDelay = `${options.delay || 0}ms`;
 
-  const image = game.image ? `<img src="${game.image}" alt="${game.title}">` : "";
-  const tag = game.type || options.tag || "Offer";
+  const safeImage = game.image ? escapeHtml(String(game.image)) : "";
+  const safeTitle = escapeHtml(String(game.title || "Unknown title"));
+  const image = game.image ? `<img src="${safeImage}" alt="${safeTitle}">` : "";
+  const tag = escapeHtml(String(game.type || options.tag || "Offer"));
   const details = [];
 
-  if (game.start) details.push(`<p class="game-detail"><strong>Starts:</strong> ${game.start}</p>`);
-  if (game.end) details.push(`<p class="game-detail"><strong>Ends:</strong> ${game.end}</p>`);
-  if (game.time) details.push(`<p class="game-detail"><strong>Note:</strong> ${game.time}</p>`);
+  if (game.start) details.push(`<p class="game-detail"><strong>Starts:</strong> ${escapeHtml(String(game.start))}</p>`);
+  if (game.end) details.push(`<p class="game-detail"><strong>Ends:</strong> ${escapeHtml(String(game.end))}</p>`);
+  if (game.time) details.push(`<p class="game-detail"><strong>Note:</strong> ${escapeHtml(String(game.time))}</p>`);
+
+  const safeLink = game.link ? escapeHtml(String(game.link)) : "";
 
   card.innerHTML = `
     ${image}
@@ -63,10 +67,10 @@ function createGameCard(game, options = {}) {
       <div class="game-meta">
         <span>${tag}</span>
       </div>
-      <h4>${game.title || "Unknown title"}</h4>
+      <h4>${safeTitle}</h4>
       ${details.join("")}
       <div class="game-actions">
-        ${game.link ? `<a class="text-link" href="${game.link}" target="_blank" rel="noreferrer">Open Offer</a>` : ""}
+        ${game.link ? `<a class="text-link" href="${safeLink}" target="_blank" rel="noreferrer">Open Offer</a>` : ""}
       </div>
     </div>
   `;
