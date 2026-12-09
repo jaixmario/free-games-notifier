@@ -1,19 +1,26 @@
 {
-  "signature": "Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
-  "updated_at": "2026-12-08T01:13:11.677506+00:00",
+  "signature": "Free to Keep::Call of Juarez: Gunslinger::https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2",
+  "updated_at": "2026-12-09T19:55:42.484395+00:00",
   "games": [
     {
       "type": "Free to Keep",
+      "title": "Call of Juarez: Gunslinger",
+      "link": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968",
+      "time": "Limited Time Offer"
+    },
+    {
+      "type": "Free to Keep",
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "time": "Limited Time Offer"
     },
     {
       "type": "Free to Keep",
       "title": "World of Warships — Starter Pack: Ishizuchi",
-      "link": "https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
+      "link": "https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/844890/1e4122e3816c4cfcd36b9ee89d427f29b8b19f21/capsule_231x87.jpg?t=1794565828",
       "time": "Limited Time Offer"
     }
   ]
