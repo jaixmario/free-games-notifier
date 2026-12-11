@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:Strange Antiquities|UPCOMING:Mystery Game 1 - Holiday Sale 2026",
-  "updated_at": "2026-12-04T07:29:14.320110+00:00",
+  "signature": "CURRENT:Skull and Bones Deluxe Edition|UPCOMING:Mystery Game 2 - Holiday Sale 2026",
+  "updated_at": "2026-12-11T08:51:43.797069+00:00",
   "current_games": [
     {
-      "title": "Strange Antiquities",
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-      "link": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
-      "start": "03 Dec 2026, 09:30 PM IST",
-      "end": "10 Dec 2026, 09:30 PM IST"
+      "title": "Skull and Bones Deluxe Edition",
+      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "link": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+      "start": "10 Dec 2026, 09:30 PM IST",
+      "end": "17 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "title": "Mystery Game 2 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "10 Dec 2026, 09:30 PM IST",
-      "end": "17 Dec 2026, 09:30 PM IST"
+      "start": "17 Dec 2026, 09:30 PM IST",
+      "end": "18 Dec 2026, 09:30 PM IST"
     }
   ]
 }

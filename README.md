@@ -35,18 +35,19 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **10 Dec 2026, 06:23 PM IST**  
+Last updated: **11 Dec 2026, 02:22 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Strange Antiquities** - free until `10 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/strange-antiquities-e37660))
+- **Skull and Bones Deluxe Edition** - free until `17 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition))
 
 ### Upcoming on Epic
-- **Mystery Game 1 - Holiday Sale 2026** - starts `10 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
+- **Mystery Game 2 - Holiday Sale 2026** - starts `17 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
 
 ### Steam
 - **Call of Juarez: Gunslinger** - Free to Keep ([Open](https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1))
 - **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3))
+- **Palworld** - Free Weekend ([Open](https://store.steampowered.com/app/1623730))
 - **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
 <!-- README_AUTO_SECTION:END -->
 

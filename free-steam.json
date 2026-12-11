@@ -1,6 +1,6 @@
 {
-  "signature": "Free to Keep::Call of Juarez: Gunslinger::https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2",
-  "updated_at": "2026-12-09T19:55:42.484395+00:00",
+  "signature": "Free Weekend::Palworld::https://store.steampowered.com/app/1623730|Free to Keep::Call of Juarez: Gunslinger::https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2",
+  "updated_at": "2026-12-11T08:52:00.935369+00:00",
   "games": [
     {
       "type": "Free to Keep",
@@ -15,6 +15,13 @@
       "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "time": "Limited Time Offer"
+    },
+    {
+      "type": "Free Weekend",
+      "title": "Palworld",
+      "link": "https://store.steampowered.com/app/1623730",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/d7df88fadc24aa44a08a6c17/c529cb4506c008085f9d5efdbcd275bf6a3dfa20/vertical_capsule_english.png?t=1796841033",
+      "time": "Play for free until %1$s."
     },
     {
       "type": "Free to Keep",
