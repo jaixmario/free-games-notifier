@@ -1,18 +1,25 @@
 {
-  "signature": "Free Weekend::Palworld::https://store.steampowered.com/app/1623730|Free to Keep::Call of Juarez: Gunslinger::https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2",
-  "updated_at": "2026-12-11T08:52:00.935369+00:00",
+  "signature": "Free Weekend::Palworld::https://store.steampowered.com/app/1623730|Free to Keep::Dying Light - Hellraid::https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_3|Free to Keep::Dying Light: The Beast - Action Hero Essentials::https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials/?snr=1_7_7_2300_150_1|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2",
+  "updated_at": "2026-12-12T05:03:17.314695+00:00",
   "games": [
     {
       "type": "Free to Keep",
-      "title": "Call of Juarez: Gunslinger",
-      "link": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968",
+      "title": "Dying Light - Hellraid",
+      "link": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_3",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/5a7135a44abcd5b56524fc58fd2f7c7206172d8f/capsule_231x87.jpg?t=1795568851",
+      "time": "Limited Time Offer"
+    },
+    {
+      "type": "Free to Keep",
+      "title": "Dying Light: The Beast - Action Hero Essentials",
+      "link": "https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials/?snr=1_7_7_2300_150_1",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/47e3c5c18761c7304b8c8657ccec2028723fbbc6/capsule_231x87.jpg?t=1795568763",
       "time": "Limited Time Offer"
     },
     {
       "type": "Free to Keep",
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_3",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4",
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "time": "Limited Time Offer"
     },
