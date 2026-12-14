@@ -1,11 +1,11 @@
 {
-  "signature": "Free Weekend::Palworld::https://store.steampowered.com/app/1623730|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
-  "updated_at": "2026-12-13T11:35:23.982318+00:00",
+  "signature": "Free Weekend::Palworld::https://store.steampowered.com/app/1623730|Free to Keep::Edge of Memories - Legacy Costume Pack::https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2|Free to Keep::World of Warships — Starter Pack: Ishizuchi::https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1",
+  "updated_at": "2026-12-14T03:11:46.301537+00:00",
   "games": [
     {
       "type": "Free to Keep",
       "title": "Edge of Memories - Legacy Costume Pack",
-      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_4",
+      "link": "https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896600/5d9657099c6dc679ca884176ae50499a740fd2be/capsule_231x87.jpg?t=1796288552",
       "time": "Limited Time Offer"
     },
