@@ -35,19 +35,19 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **19 Dec 2026, 04:57 PM IST**  
+Last updated: **19 Dec 2026, 09:59 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **PlateUp!** - free until `19 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/plateup-a99631))
+- **1000xRESIST** - free until `20 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/1000xresist-fd0537))
 
 ### Upcoming on Epic
-- **Mystery Game 4 - Holiday Sale 2026** - starts `19 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
+- **Mystery Game 5 - Holiday Sale 2026** - starts `20 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
 
 ### Steam
 - **HITMAN WOA - The Undying Pack** - Free to Keep ([Open](https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack/?snr=1_7_7_2300_150_3))
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5))
-- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_6))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_6))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_5))
 - **Vampire Party** - Free to Keep ([Open](https://store.steampowered.com/app/5711280/Vampire_Party/?snr=1_7_7_2300_150_2))
 - **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_4))
 <!-- README_AUTO_SECTION:END -->
