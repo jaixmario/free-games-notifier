@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:1000xRESIST|UPCOMING:Mystery Game 5 - Holiday Sale 2026",
-  "updated_at": "2026-12-19T16:29:33.031328+00:00",
+  "signature": "CURRENT:Graveyard Keeper|UPCOMING:Mystery Game 6 - Holiday Sale 2026",
+  "updated_at": "2026-12-20T16:47:26.958909+00:00",
   "current_games": [
     {
-      "title": "1000xRESIST",
-      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-      "link": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
-      "start": "19 Dec 2026, 09:30 PM IST",
-      "end": "20 Dec 2026, 09:30 PM IST"
+      "title": "Graveyard Keeper",
+      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+      "link": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+      "start": "20 Dec 2026, 09:30 PM IST",
+      "end": "21 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 5 - Holiday Sale 2026",
+      "title": "Mystery Game 6 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "20 Dec 2026, 09:30 PM IST",
-      "end": "21 Dec 2026, 09:30 PM IST"
+      "start": "21 Dec 2026, 09:30 PM IST",
+      "end": "22 Dec 2026, 09:30 PM IST"
     }
   ]
 }

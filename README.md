@@ -35,20 +35,19 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **20 Dec 2026, 05:06 PM IST**  
+Last updated: **20 Dec 2026, 10:17 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **1000xRESIST** - free until `20 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/1000xresist-fd0537))
+- **Graveyard Keeper** - free until `21 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116))
 
 ### Upcoming on Epic
-- **Mystery Game 5 - Holiday Sale 2026** - starts `20 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
+- **Mystery Game 6 - Holiday Sale 2026** - starts `21 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
 
 ### Steam
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5))
-- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4))
-- **Vampire Party** - Free to Keep ([Open](https://store.steampowered.com/app/5711280/Vampire_Party/?snr=1_7_7_2300_150_2))
-- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_3))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3))
+- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
 <!-- README_AUTO_SECTION:END -->
 
 ---
