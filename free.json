@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:Graveyard Keeper|UPCOMING:Mystery Game 6 - Holiday Sale 2026",
-  "updated_at": "2026-12-20T16:47:26.958909+00:00",
+  "signature": "CURRENT:Demonic Mahjong|UPCOMING:Mystery Game 7 - Holiday Sale 2026",
+  "updated_at": "2026-12-22T00:01:08.564171+00:00",
   "current_games": [
     {
-      "title": "Graveyard Keeper",
-      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
-      "link": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
-      "start": "20 Dec 2026, 09:30 PM IST",
-      "end": "21 Dec 2026, 09:30 PM IST"
+      "title": "Demonic Mahjong",
+      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+      "link": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+      "start": "21 Dec 2026, 09:30 PM IST",
+      "end": "22 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 6 - Holiday Sale 2026",
+      "title": "Mystery Game 7 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "21 Dec 2026, 09:30 PM IST",
-      "end": "22 Dec 2026, 09:30 PM IST"
+      "start": "22 Dec 2026, 09:30 PM IST",
+      "end": "23 Dec 2026, 09:30 PM IST"
     }
   ]
 }
