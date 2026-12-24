@@ -35,18 +35,18 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **24 Dec 2026, 06:42 PM IST**  
+Last updated: **25 Dec 2026, 03:58 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Fortune Seller** - free until `24 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/fortune-seller-218103))
+- **Sea of Stars: Sunset Edition** - free until `25 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97))
 
 ### Upcoming on Epic
-- **Mystery Game 9 - Holiday Sale 2026** - starts `24 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
+- **Mystery Game 10 - Holiday Sale 2026** - starts `25 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
 
 ### Steam
-- **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4))
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5))
+- **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_5))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4))
 - **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3))
 - **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
 <!-- README_AUTO_SECTION:END -->
