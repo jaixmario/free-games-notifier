@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:Sea of Stars: Sunset Edition|UPCOMING:Mystery Game 10 - Holiday Sale 2026",
-  "updated_at": "2026-12-24T22:28:11.097246+00:00",
+  "signature": "CURRENT:DEATHLOOP|UPCOMING:Mystery Game 11 - Holiday Sale 2026",
+  "updated_at": "2026-12-25T22:27:21.619061+00:00",
   "current_games": [
     {
-      "title": "Sea of Stars: Sunset Edition",
-      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
-      "link": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
-      "start": "24 Dec 2026, 09:30 PM IST",
-      "end": "25 Dec 2026, 09:30 PM IST"
+      "title": "DEATHLOOP",
+      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "link": "https://store.epicgames.com/en-US/p/deathloop",
+      "start": "25 Dec 2026, 09:30 PM IST",
+      "end": "26 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 10 - Holiday Sale 2026",
+      "title": "Mystery Game 11 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "25 Dec 2026, 09:30 PM IST",
-      "end": "26 Dec 2026, 09:30 PM IST"
+      "start": "26 Dec 2026, 09:30 PM IST",
+      "end": "27 Dec 2026, 09:30 PM IST"
     }
   ]
 }
