@@ -35,7 +35,7 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **27 Dec 2026, 09:43 AM IST**  
+Last updated: **27 Dec 2026, 06:08 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
@@ -46,8 +46,8 @@ Source: Epic fallback from saved state, Steam live data
 
 ### Steam
 - **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_2))
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4))
-- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4))
 <!-- README_AUTO_SECTION:END -->
 
 ---
