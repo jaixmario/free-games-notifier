@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:UNBEATABLE|UPCOMING:Mystery Game 12 - Holiday Sale 2026",
-  "updated_at": "2026-12-26T21:21:48.643532+00:00",
+  "signature": "CURRENT:Monument Valley 3|UPCOMING:Mystery Game 13 - Holiday Sale 2026",
+  "updated_at": "2026-12-27T21:52:00.211079+00:00",
   "current_games": [
     {
-      "title": "UNBEATABLE",
-      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-      "link": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
-      "start": "26 Dec 2026, 09:30 PM IST",
-      "end": "27 Dec 2026, 09:30 PM IST"
+      "title": "Monument Valley 3",
+      "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+      "link": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642",
+      "start": "27 Dec 2026, 09:30 PM IST",
+      "end": "28 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 12 - Holiday Sale 2026",
+      "title": "Mystery Game 13 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "27 Dec 2026, 09:30 PM IST",
-      "end": "28 Dec 2026, 09:30 PM IST"
+      "start": "28 Dec 2026, 09:30 PM IST",
+      "end": "29 Dec 2026, 09:30 PM IST"
     }
   ]
 }
