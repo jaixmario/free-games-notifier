@@ -35,19 +35,20 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **28 Dec 2026, 10:12 AM IST**  
+Last updated: **28 Dec 2026, 09:01 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
 - **Monument Valley 3** - free until `28 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/monument-valley-3-e8f642))
 
 ### Upcoming on Epic
-- **Mystery Game 13 - Holiday Sale 2026** - starts `28 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
+- **Alien: Isolation** - starts `28 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/alien-isolation))
+- **Mystery Game 14 - Holiday Sale 2026** - starts `29 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
 
 ### Steam
-- **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4))
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_2))
-- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3))
+- **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_3))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_2))
 <!-- README_AUTO_SECTION:END -->
 
 ---
