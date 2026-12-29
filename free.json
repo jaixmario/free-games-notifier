@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:Alien: Isolation|UPCOMING:Mystery Game 14 - Holiday Sale 2026",
-  "updated_at": "2026-12-29T01:27:48.911502+00:00",
+  "signature": "CURRENT:The Survivalists|UPCOMING:Mystery Game 15 - Holiday Sale 2026",
+  "updated_at": "2026-12-29T23:02:56.960910+00:00",
   "current_games": [
     {
-      "title": "Alien: Isolation",
-      "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-      "link": "https://store.epicgames.com/en-US/p/alien-isolation",
-      "start": "28 Dec 2026, 09:30 PM IST",
-      "end": "29 Dec 2026, 09:30 PM IST"
+      "title": "The Survivalists",
+      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+      "link": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
+      "start": "29 Dec 2026, 09:30 PM IST",
+      "end": "30 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 14 - Holiday Sale 2026",
+      "title": "Mystery Game 15 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "29 Dec 2026, 09:30 PM IST",
-      "end": "30 Dec 2026, 09:30 PM IST"
+      "start": "30 Dec 2026, 09:30 PM IST",
+      "end": "31 Dec 2026, 09:30 PM IST"
     }
   ]
 }
