@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:The Survivalists|UPCOMING:Mystery Game 15 - Holiday Sale 2026",
-  "updated_at": "2026-12-29T23:02:56.960910+00:00",
+  "signature": "CURRENT:Another Crab's Treasure|UPCOMING:Mystery Game 16 - Holiday Sale 2026",
+  "updated_at": "2026-12-30T23:15:02.492691+00:00",
   "current_games": [
     {
-      "title": "The Survivalists",
-      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
-      "link": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
-      "start": "29 Dec 2026, 09:30 PM IST",
-      "end": "30 Dec 2026, 09:30 PM IST"
+      "title": "Another Crab's Treasure",
+      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "link": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
+      "start": "30 Dec 2026, 09:30 PM IST",
+      "end": "31 Dec 2026, 09:30 PM IST"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 15 - Holiday Sale 2026",
+      "title": "Mystery Game 16 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/en-US/p/[]",
-      "start": "30 Dec 2026, 09:30 PM IST",
-      "end": "31 Dec 2026, 09:30 PM IST"
+      "start": "31 Dec 2026, 09:30 PM IST",
+      "end": "07 Jan 2027, 09:30 PM IST"
     }
   ]
 }
