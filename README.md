@@ -35,14 +35,14 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **31 Dec 2026, 07:22 PM IST**  
+Last updated: **01 Jan 2027, 04:37 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Another Crab's Treasure** - free until `31 Dec 2026, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46))
+- **PAYDAY 3** - free until `07 Jan 2027, 09:30 PM IST` ([Claim](https://store.epicgames.com/en-US/p/payday-3))
 
 ### Upcoming on Epic
-- **Mystery Game 16 - Holiday Sale 2026** - starts `31 Dec 2026, 09:30 PM IST` ([Store page](https://store.epicgames.com/en-US/p/[]))
+- No upcoming Epic Games reveals right now.
 
 ### Steam
 - **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_2))
